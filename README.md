@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Zaragoza Limachi  
 
-<!--
-**zaralimachi/zaralimachi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Economist & Quantitative Research Specialist** based in Lima, Peru.  
+I work at the intersection of **data, public policy, and gender research**, designing and analyzing rigorous impact evaluations across Latin America.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 About Me  
+
+I hold a **Bachelor’s degree in Economics from the University of Lima** and have over **four years of experience** in applied research, impact evaluation, and quantitative data analysis.  
+My work combines **econometrics, data visualization, and experimental design** to inform policy decisions related to **gender, education, migration, and economic development**.  
+
+Currently, I am a **Quantitative Research Specialist at Equilibrium** and have previously collaborated with **Innovation for Poverty Action (IPA)** on randomized control trials (RCTs) and choice experiments in partnership with multilateral organizations and public institutions.  
+
+---
+
+## 🧠 Research Focus  
+
+- Gender and labor market dynamics  
+- Education and behavioral interventions  
+- Migration and development  
+- Informality and inequality in Latin America  
